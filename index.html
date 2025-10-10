@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Queries</title>
+    <style>
+      .card {
+        background-color: gray;
+        color: white;
+        padding: 10px;
+        margin: 50px auto;
+      }
+
+      /* 
+       Media queries allow styling for different media. 
+       Media Types: all, screen, print, speech
+       Media Features: max-width, max-height, min-width, min-height, aspect-ratio, orientation, resolution.
+       Logical Operators: and, not, only. 
+
+       syntax: @media not|only media-type logicalOperator (media feature) { CSS style rules }
+      */
+      @media screen and (max-width: 450px) {
+        .card {
+          background-color: burlywood;
+          color: blue;
+        }
+      }
+
+      /* print */
+      @media print {
+        .card {
+          background-color: blueviolet;
+          color: aquamarine;
+        }
+      }
+
+      /* min-width and orientation */
+      @media only screen and (min-width: 768px) and (orientation: landscape) {
+        .card {
+          background-color: chartreuse;
+          color: brown;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Media Queries</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui,
+        repellendus sunt? Provident mollitia sint necessitatibus temporibus,
+        asperiores quod illum quae esse veniam corrupti maxime assumenda
+        voluptates vitae minima neque porro.
+      </p>
+    </div>
+  </body>
+</html>
